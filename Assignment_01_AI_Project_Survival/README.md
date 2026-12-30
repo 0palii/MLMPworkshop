@@ -1,6 +1,7 @@
 **Project**
 
 Repository: https://github.com/facebookresearch/segment-anything.git
+
 Exact commit: dca509fe793f601edb92606367a655c15ac00fdf
 
 Inference task: Image segmentation (automatic mask generation)
