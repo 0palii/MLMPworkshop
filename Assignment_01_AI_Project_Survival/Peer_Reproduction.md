@@ -1,4 +1,4 @@
-**Reviewer:**
+**Reviewer:** Jay
 
 Peer Repo: https://github.com/0palii/MLMPworkshop/blob/main/workshop02_AI_Project_Survival/README.md
 
