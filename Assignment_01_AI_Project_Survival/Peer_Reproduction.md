@@ -11,3 +11,5 @@ Failed step:User location keep causing errors.
 Missing information:Forgot to mention that other students need to set up a directory named checkpoints/checkpoint.
 
 Suggested fix: Remember to remind other students to replace their own location of the files and models.
+
+Changes made after peer review: I added the step to create the `checkpoints` folder and the model download command, and replaced my personal paths with relative paths. I also added the exact commit. After the review, I changed the example input to `truck.jpg`, which is included in the SAM repository, and ran the inference again.
