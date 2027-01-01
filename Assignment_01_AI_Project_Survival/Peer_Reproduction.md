@@ -1,6 +1,6 @@
 **Reviewer:** Jay
 
-Peer Repo: https://github.com/0palii/MLMPworkshop/blob/main/workshop02_AI_Project_Survival/README.md
+Peer Repo: [https://github.com/0palii/MLMPworkshop/blob/main/workshop02_AI_Project_Survival/README.md](https://github.com/0palii/MLMPworkshop/blob/e55f08d3fb7f7c68f3570d097ac3b61891708377/Assignment_01_AI_Project_Survival/README.md)
 
 Reproduction result: PASS
 
